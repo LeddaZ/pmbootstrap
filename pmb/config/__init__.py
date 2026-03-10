@@ -587,8 +587,8 @@ git_repos = {
         "git@gitlab.alpinelinux.org:alpine/aports.git",
     ],
     "pmaports": [
-        "https://gitlab.postmarketos.org/postmarketOS/pmaports.git",
-        "git@gitlab.postmarketos.org:postmarketOS/pmaports.git",
+        "https://github.com/LeddaZ/pmaports.git",
+        "git@github.com:LeddaZ/pmaports.git",
     ],
 }
 

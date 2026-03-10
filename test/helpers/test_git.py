@@ -19,8 +19,8 @@ def test_remote_to_clean_url() -> None:
 
     assert remote_to_name_and_clean_url(raw_http_remote_with_token) == (name_1, clean_http_remote)
 
-    raw_git_remote = "newbyte	git@gitlab.postmarketos.org:postmarketOS/pmaports.git (fetch)"
-    clean_git_remote = "git@gitlab.postmarketos.org:postmarketOS/pmaports.git (fetch)"
+    raw_git_remote = "newbyte	git@github.com:LeddaZ/pmaports.git (fetch)"
+    clean_git_remote = "git@github.com:LeddaZ/pmaports.git (fetch)"
 
     assert remote_to_name_and_clean_url(raw_git_remote) == (name_2, clean_git_remote)
 
